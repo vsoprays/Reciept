@@ -1,0 +1,205 @@
+/* responsive.css */
+
+/* Independent payment section styling */
+hr {
+  width: min(92vw, 450px);
+  max-width: calc(100% - 32px);
+  border: none;
+  height: 2px;
+  background: #eef1f4;
+  margin: 32px auto;
+}
+
+.payment-row {
+  width: min(92vw, 450px);
+  margin: 24px auto;
+  background: #fff;
+  padding: 20px;
+}
+
+.my-pay-btn {
+  width: min(92vw, 450px);
+  margin: 24px auto;
+  background: #1f2636;
+  border-radius: 16px;
+  padding: 8px;
+}
+
+/* Style the pay button to match design */
+.pay-btn {
+  width: 100%;
+  padding: 16px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Make the slot and paper scale with viewport while keeping a max width */
+.receipt-top-slot {
+  width: min(92vw, 550px);
+  max-width: 100%;
+}
+
+.receipt-body {
+  width: min(90vw, 460px);
+  max-width: calc(100% - 32px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* Pay button should be fluid on small screens */
+.pay-btn {
+  width: 100%;
+  max-width: 450px;
+  padding: 18px;
+  box-sizing: border-box;
+}
+
+/* Ensure wrap doesn't force overflow and center content */
+.wrap {
+  width: 100%;
+  max-width: 420px;
+  margin: 18px auto;
+}
+
+/* Tweak topbar / spacing for smaller viewports */
+@media (max-width: 600px) {
+  .topbar {
+    padding: 18px 12px;
+    gap: 12px;
+  }
+  .topbar h1 {
+    font-size: 18px;
+  }
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .receipt-card {
+    padding-top: 36px;
+  }
+  .receipt-body {
+    padding: 12px;
+  }
+  .amounts {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .participants::before {
+    left: 44px;
+  }
+  .avatar {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* Fine tune for very small phones */
+@media (max-width: 420px) {
+  .wrap {
+    padding: 0 12px;
+  }
+  .receipt-top-slot {
+    top: 8px;
+  }
+  .receipt-body {
+    top: 48px;
+    width: calc(100% - 28px);
+  }
+  .pay-btn {
+    padding: 14px;
+    font-size: 16px;
+    letter-spacing: normal;
+  }
+  .amounts .label {
+    font-size: 16px;
+  }
+  .amounts .value {
+    font-size: 14px;
+  }
+}
+
+/* Accessibility: ensure images and avatars don't overflow their containers */
+.avatar img,
+.avatar {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Payment method section styling */
+.Methods {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0;
+  font-size: 16px;
+}
+
+.Methods .label {
+  color: #21293b;
+  font-weight: 500;
+}
+
+.Methods .muted {
+  color: #9aa3ad;
+}
+
+.brand-chip {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #2f5eff, #2b4de8);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+/* Style the pay button */
+.pay-btn {
+  width: 100%;
+  padding: 16px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+/* Receipt card doesn't need margin since payment is fixed */
+.receipt-card {
+  margin-bottom: 0;
+}
+
+/* Additional responsive tweaks for payment section */
+@media (max-width: 600px) {
+  .page-bg {
+    padding-bottom: 240px;
+  }
+
+  hr {
+    bottom: 200px;
+    width: calc(100% - 32px);
+  }
+
+  .payment-row,
+  .my-pay-btn {
+    width: calc(100% - 32px);
+    padding: 12px;
+  }
+
+  .pay-btn {
+    padding: 16px;
+    font-size: 16px;
+  }
+}

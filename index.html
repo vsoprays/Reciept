@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Receipt / Payment Status</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/6a58da4459.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="page-bg">
+      <header class="topbar">
+        <button class="icon-btn">
+          <span class="material-icons-outlined">arrow_back</span>
+        </button>
+        <h1>Payment Status</h1>
+        <button class="icon-btn">
+          <span class="material-icons-outlined">share</span>
+        </button>
+      </header>
+
+      <main class="wrap">
+        <section class="receipt-card">
+          <div class="receipt-top-slot">
+            <!-- slot rim / housing for paper -->
+            <div class="receipt-body">
+              <div class="receipt-header">
+                <small class="muted">Trip Invoice — Japan Summer 2025</small>
+              </div>
+
+              <div class="amounts">
+                <div>
+                  <div class="label">Total</div>
+                  <br />
+                  <div class="label">Per Person</div>
+                </div>
+                <div>
+                  <div class="value">$30,000</div>
+                  <br />
+                  <div class="value">$6,000</div>
+                </div>
+              </div>
+
+              <ul class="participants">
+                <li>
+                  <div class="left">
+                    <img src="m1.png" alt="pic" class="avatar" />
+                    <div class="pname">You</div>
+                  </div>
+                  <div class="status paid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                    Paid
+                  </div>
+                </li>
+                <li>
+                  <div class="left">
+                    <img src="m2.png" alt="pic" class="avatar" />
+                    <div class="pname">Precious</div>
+                  </div>
+                  <div class="status paid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                    Paid
+                  </div>
+                </li>
+                <li>
+                  <div class="left">
+                    <img src="m3.png" alt="pic" class="avatar" />
+                    <div class="pname">Busayo</div>
+                  </div>
+                  <div class="status paid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                    Paid
+                  </div>
+                </li>
+                <li>
+                  <div class="left">
+                    <img src="m4.png" alt="pic" class="avatar" />
+                    <div class="pname">Hope</div>
+                  </div>
+                  <div class="status unpaid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-exclamation"></i></span> Unpaid
+                  </div>
+                </li>
+                <li>
+                  <div class="left">
+                    <img src="m5.png" alt="pic" class="avatar" />
+                    <div class="pname">Dara</div>
+                  </div>
+                  <div class="status unpaid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-exclamation"></i></span> Unpaid
+                  </div>
+                </li>
+
+                <li>
+                  <div class="left">
+                    <img src="m1.png" alt="pic" class="avatar" />
+                    <div class="pname">Dayond</div>
+                  </div>
+                  <div class="status unpaid">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-exclamation"></i></span> Unpaid
+                  </div>
+                </li>
+              </ul>
+
+              <div class="progress-row">
+                <div class="progress-info">
+                  <div class="label">Payment Status</div>
+                  <div class="big-status">UNPAID</div>
+                </div>
+
+                <div class="progress-track">
+                  <div class="dot done">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                  </div>
+                  <div class="line done"></div>
+                  <div class="dot done">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                  </div>
+                  <div class="line done"></div>
+                  <div class="dot done">
+                    <span class="material-icons-outlined"><i class="fa-solid fa-circle-check"></i></span>
+                  </div>
+                  <div class="line pending"></div>
+                  <div class="dot pending"><i class="fa-solid fa-stamp"></i></div>
+                </div>
+              </div>
+
+              <div class="actions">
+                <button class="btn ghost">Send Reminder</button>
+                <button class="btn">Download Invoice</button>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <div class="my-payment-row">
+      <hr />
+      <section class="payment-row">
+        <div class="method">
+          <div class="Methods">
+            <div class="labels">Payment Method</div>
+            <div class="muteds">Visa Ending 2986</div>
+            <div class="brand-chip">V</div>
+          </div>
+        </div>
+      </section>
+      <div class="my-pay-btn">
+        <button class="pay-btn">Pay Now</button>
+      </div>
+    </div>
+  </body>
+</html>
